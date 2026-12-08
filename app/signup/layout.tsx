@@ -13,8 +13,8 @@ export default function SignupLayout({
         <nav className="bg-card/40 backdrop-blur-md rounded-2xl border border-card/20 px-6 py-4 flex items-center justify-between shadow-sm">
           <Link href="/" className="flex items-center gap-2">
             <Image
-              src="/nexafx 3.png"
-              alt="NexaFX Logo"
+              src="/exana 3.png"
+              alt="Exana Logo"
               width={120}
               height={120}
               className="object-contain"

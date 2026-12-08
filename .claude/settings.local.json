@@ -1,7 +1,7 @@
 {
   "permissions": {
     "allow": [
-      "Bash(git -C /Users/user/Desktop/Projects/NexaFx-web log --oneline -20)",
+      "Bash(git -C /Users/user/Desktop/Projects/Exana-web log --oneline -20)",
       "Bash(npm run build:*)",
       "Bash(ls:*)",
       "Bash(git:*)"

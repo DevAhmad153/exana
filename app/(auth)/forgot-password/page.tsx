@@ -89,7 +89,7 @@ export default function ForgotPasswordPage() {
                 <div className="flex justify-between items-center px-8 py-6 backdrop-blur-sm bg-white/10">
                     <Image
                         src="/logo.png"
-                        alt="NexaFX"
+                        alt="Exana"
                         width={120}
                         height={40}
                         priority
@@ -166,7 +166,7 @@ export default function ForgotPasswordPage() {
                             <div className="flex justify-center mb-6">
                                 <Image
                                     src="/logo.png"
-                                    alt="NexaFX"
+                                    alt="Exana"
                                     width={120}
                                     height={40}
                                     priority

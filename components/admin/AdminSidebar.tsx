@@ -48,7 +48,7 @@ export function AdminSidebar({ isOpen, onClose }: Props) {
                         {!isCollapsed && (
                             <Image
                                 src="/icons/logo.svg"
-                                alt="NexaFX"
+                                alt="Exana"
                                 width={100}
                                 height={32}
                                 priority

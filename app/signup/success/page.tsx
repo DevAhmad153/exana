@@ -42,7 +42,7 @@ export default function SuccessPage() {
       <div className="space-y-6">
         <p className="text-zinc-500 font-medium max-w-sm mx-auto">
           Your account has been successfully verified. You now have full access
-          to NexaFX.
+          to Exana.
         </p>
 
         <div className="pt-8">

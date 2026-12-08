@@ -9,7 +9,7 @@ export default function CTA() {
         </h2>
 
         <p className="text-slate-400 mb-10">
-          Join thousands using NexaFX for seamless transactions.
+          Join thousands using Exana for seamless transactions.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center">

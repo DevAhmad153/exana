@@ -14,7 +14,7 @@ export default function Navbar() {
         {/* Logo */}
         <Image
           src="/logo.png"
-          alt="NexaFX Logo"
+          alt="Exana Logo"
           width={110}
           height={36}
           className="object-contain"

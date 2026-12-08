@@ -7,7 +7,7 @@ export default function Footer() {
         <div>
           <Image
             src="/logo.png"
-            alt="NexaFX Logo"
+            alt="Exana Logo"
             width={120}
             height={40}
             className="object-contain mb-4"
@@ -42,7 +42,7 @@ export default function Footer() {
       </div>
 
       <p className="text-center text-xs text-slate-400 mt-10">
-        © 2024 NexaFX. All rights reserved.
+        © 2024 Exana. All rights reserved.
       </p>
     </footer>
   );

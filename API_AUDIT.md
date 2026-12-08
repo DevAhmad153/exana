@@ -1,4 +1,4 @@
-# NexaFX Web — API Integration Audit
+# Exana Web — API Integration Audit
 
 **Date:** 2026-05-27
 **Tester:** devhenryno

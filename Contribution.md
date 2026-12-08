@@ -1,6 +1,6 @@
-# Contributing to NexaFx
+# Contributing to Exana
 
-Thank you for your interest in contributing to **NexaFx**! 🚀 We welcome contributions from the community and appreciate your efforts to improve the project. Please follow the guidelines below to ensure a smooth collaboration.
+Thank you for your interest in contributing to **Exana**! 🚀 We welcome contributions from the community and appreciate your efforts to improve the project. Please follow the guidelines below to ensure a smooth collaboration.
 
 ---
 ### Important Note Before Applying 📝
@@ -63,12 +63,12 @@ Ensure you have the following installed:
 1. **Fork the repository** on GitHub.
 2. Clone your fork to your local machine:
    ```sh
-   git clone https://github.com/your-username/NexaFx-web.git
-   cd Nexafx-web
+   git clone https://github.com/your-username/Exana-web.git
+   cd Exana-web
    ```
 3. Add the upstream repository:
    ```sh
-   git remote add upstream https://github.com/Nexacore-Org/Nexafx-web.git
+   git remote add upstream https://github.com/Nexacore-Org/Exana-web.git
    ```
 
 ### Install Dependencies
@@ -143,6 +143,6 @@ chore: update dependencies
 ---
 
 ## Need Help?
-If you have any questions, feel free to ask in our **telegram community** [https://t.me/Nexafx](https://t.me/+WkWO3kNnA-1mYzVk).
+If you have any questions, feel free to ask in our **telegram community** [https://t.me/Exana](https://t.me/+WkWO3kNnA-1mYzVk).
 
 Thank you for contributing! 
