@@ -1,8 +1,10 @@
-# NexaFX
+# Exana
+
+> A Web3 currency exchange platform for Naira, global currencies and crypto, built on Stellar.
 
 ## Next-Generation Web3 Currency Exchange Platform
 
-NexaFX is a cutting-edge currency exchange platform that bridges traditional finance with blockchain technology, offering seamless conversions between the Nigerian Naira, global currencies, and cryptocurrencies. Built on Web3 principles and integrated with the Stellar ecosystem, NexaFX delivers a secure, transparent, and cost-effective solution for all your financial exchange needs.
+Exana is a cutting-edge currency exchange platform that bridges traditional finance with blockchain technology, offering seamless conversions between the Nigerian Naira, global currencies, and cryptocurrencies. Built on Web3 principles and integrated with the Stellar ecosystem, Exana delivers a secure, transparent, and cost-effective solution for all your financial exchange needs.
 
 ## 🌟 Key Features
 
@@ -15,7 +17,7 @@ NexaFX is a cutting-edge currency exchange platform that bridges traditional fin
 
 ## 🛠️ Technology Stack
 
-NexaFX is built on a robust technological foundation:
+Exana is built on a robust technological foundation:
 
 - Web3 architecture for decentralized operations
 - Smart contracts for autonomous transaction processing
@@ -36,8 +38,8 @@ NexaFX is built on a robust technological foundation:
 1. Clone the repository:
 
    ```
-   git clone https://github.com/yourusername/nexafx.git
-   cd nexafx
+   git clone https://github.com/Abolax123/exana.git
+   cd exana
    ```
 
 2. Install dependencies:
@@ -64,7 +66,7 @@ NexaFX is built on a robust technological foundation:
 
 ## 🔐 Security
 
-NexaFX prioritizes the security of user funds and data:
+Exana prioritizes the security of user funds and data:
 
 - All transactions are verified and recorded on the blockchain
 - Smart contracts undergo rigorous testing and auditing
@@ -80,7 +82,7 @@ NexaFX prioritizes the security of user funds and data:
 
 ## 🤝 Contributing
 
-We welcome contributions from the community! Please read our [Contributing Guidelines](https://github.com/Nexacore-Org/NexaFx-web/blob/main/Contribution.md) before submitting pull requests.
+We welcome contributions from the community! Please read our [Contributing Guidelines](Contribution.md) before submitting pull requests.
 
 ## 📝 License
 
@@ -91,11 +93,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 Having trouble? Reach out to us:
 
 - Submit an issue on GitHub
-- Telegram: [https://t.me/NexaFx](https://t.me/+WkWO3kNnA-1mYzVk)
-- Email us at [contact@nexacore.org](mailto:nexacore.org@gmail.com)
+- Telegram: [https://t.me/Exana](https://t.me/+WkWO3kNnA-1mYzVk)
 
 ## 📧 Contact
 
 ---
 
-**NexaFX** - Bridging Traditional Finance and DeFi for a Borderless Financial Future
+**Exana** - Bridging Traditional Finance and DeFi for a Borderless Financial Future

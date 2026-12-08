@@ -70,7 +70,7 @@ const DepositMethods: React.FC<DepositMethodTypes> = ({ toggleDeposit }) => {
       id: "instant",
       title: "Instant Deposit",
       description:
-        "Send crypto directly to your NexaFX wallet address. Just copy your address and make the transfer.",
+        "Send crypto directly to your Exana wallet address. Just copy your address and make the transfer.",
       fee: "0%",
       icon: <Wallet className="w-5 h-5 text-foreground" />,
     },
